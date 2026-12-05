@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04 19:02 UTC",
+  "updated": "2026-12-05 01:44 UTC",
   "vantage": "GitHub Actions runner (US)",
   "sample": false,
   "models": [
@@ -17,7 +17,7 @@
       "provider": "Groq",
       "price": 0.6,
       "status": "ok",
-      "ttft": 0.54,
+      "ttft": 0.41,
       "tps": 487
     },
     {
@@ -26,8 +26,8 @@
       "provider": "Groq",
       "price": 0.3,
       "status": "ok",
-      "ttft": 0.54,
-      "tps": 946
+      "ttft": 0.38,
+      "tps": 964
     },
     {
       "id": "groq-qwen",
@@ -42,18 +42,16 @@
       "label": "Gemini 3.6 Flash",
       "provider": "Google",
       "price": 3.75,
-      "status": "ok",
-      "ttft": 8.49,
-      "tps": 1368
+      "status": "error",
+      "note": "HTTP 403: [{ \"error\": { \"code\": 403, \"message\": \"The Gemini API free tier is not available for this project. To use the Gemini API, please set up billing to upg"
     },
     {
       "id": "gem-flash25",
       "label": "Gemini 3.5 Flash-Lite",
       "provider": "Google",
       "price": 2.5,
-      "status": "ok",
-      "ttft": 1.15,
-      "tps": 364
+      "status": "error",
+      "note": "HTTP 403: [{ \"error\": { \"code\": 403, \"message\": \"The Gemini API free tier is not available for this project. To use the Gemini API, please set up billing to upg"
     },
     {
       "id": "or-qwennext",
@@ -73,15 +71,6 @@
     }
   ],
   "history": [
-    {
-      "t": "08:34 UTC",
-      "scores": {
-        "groq-gptoss120": 489,
-        "groq-gptoss20": 857,
-        "gem-flash20": 1551,
-        "gem-flash25": 223
-      }
-    },
     {
       "t": "16:47 UTC",
       "scores": {
@@ -934,6 +923,13 @@
         "groq-gptoss20": 946,
         "gem-flash20": 1368,
         "gem-flash25": 364
+      }
+    },
+    {
+      "t": "01:44 UTC",
+      "scores": {
+        "groq-gptoss120": 487,
+        "groq-gptoss20": 964
       }
     }
   ]
