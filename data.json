@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16 14:50 UTC",
+  "updated": "2026-12-16 22:24 UTC",
   "vantage": "GitHub Actions runner (US)",
   "sample": false,
   "models": [
@@ -17,8 +17,8 @@
       "provider": "Groq",
       "price": 0.6,
       "status": "ok",
-      "ttft": 0.44,
-      "tps": 481
+      "ttft": 0.31,
+      "tps": 487
     },
     {
       "id": "groq-gptoss20",
@@ -26,8 +26,8 @@
       "provider": "Groq",
       "price": 0.3,
       "status": "ok",
-      "ttft": 0.51,
-      "tps": 790
+      "ttft": 0.19,
+      "tps": 986
     },
     {
       "id": "groq-qwen",
@@ -71,15 +71,6 @@
     }
   ],
   "history": [
-    {
-      "t": "02:59 UTC",
-      "scores": {
-        "groq-gptoss120": 486,
-        "groq-gptoss20": 725,
-        "gem-flash20": 1024,
-        "gem-flash25": 317
-      }
-    },
     {
       "t": "10:46 UTC",
       "scores": {
@@ -886,6 +877,13 @@
       "scores": {
         "groq-gptoss120": 481,
         "groq-gptoss20": 790
+      }
+    },
+    {
+      "t": "22:24 UTC",
+      "scores": {
+        "groq-gptoss120": 487,
+        "groq-gptoss20": 986
       }
     }
   ]
