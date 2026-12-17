@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17 15:45 UTC",
+  "updated": "2026-12-17 20:00 UTC",
   "vantage": "GitHub Actions runner (US)",
   "sample": false,
   "models": [
@@ -17,8 +17,8 @@
       "provider": "Groq",
       "price": 0.6,
       "status": "ok",
-      "ttft": 0.36,
-      "tps": 469
+      "ttft": 0.34,
+      "tps": 494
     },
     {
       "id": "groq-gptoss20",
@@ -26,8 +26,8 @@
       "provider": "Groq",
       "price": 0.3,
       "status": "ok",
-      "ttft": 0.45,
-      "tps": 660
+      "ttft": 0.33,
+      "tps": 969
     },
     {
       "id": "groq-qwen",
@@ -43,15 +43,16 @@
       "provider": "Google",
       "price": 3.75,
       "status": "error",
-      "note": "HTTP 403: [{ \"error\": { \"code\": 403, \"message\": \"The Gemini API free tier is not available for this project. To use the Gemini API, please set up billing to upg"
+      "note": "This operation was aborted"
     },
     {
       "id": "gem-flash25",
       "label": "Gemini 3.5 Flash-Lite",
       "provider": "Google",
       "price": 2.5,
-      "status": "error",
-      "note": "HTTP 403: [{ \"error\": { \"code\": 403, \"message\": \"The Gemini API free tier is not available for this project. To use the Gemini API, please set up billing to upg"
+      "status": "ok",
+      "ttft": 0.93,
+      "tps": 240
     },
     {
       "id": "or-qwennext",
@@ -66,21 +67,11 @@
       "label": "Gemma 4 31B",
       "provider": "OpenRouter (free)",
       "price": 0,
-      "status": "ok",
-      "ttft": 1.25,
-      "tps": 39
+      "status": "error",
+      "note": "HTTP 429: {\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"google/gemma-4-31b-it:free is temporarily rate-limited upstream. Please re"
     }
   ],
   "history": [
-    {
-      "t": "07:41 UTC",
-      "scores": {
-        "groq-gptoss120": 479,
-        "groq-gptoss20": 841,
-        "gem-flash20": 857,
-        "gem-flash25": 303
-      }
-    },
     {
       "t": "16:14 UTC",
       "scores": {
@@ -880,6 +871,14 @@
         "groq-gptoss120": 469,
         "groq-gptoss20": 660,
         "or-gemma": 39
+      }
+    },
+    {
+      "t": "20:00 UTC",
+      "scores": {
+        "groq-gptoss120": 494,
+        "groq-gptoss20": 969,
+        "gem-flash25": 240
       }
     }
   ]
