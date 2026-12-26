@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26 06:37 UTC",
+  "updated": "2026-12-26 13:41 UTC",
   "vantage": "GitHub Actions runner (US)",
   "sample": false,
   "models": [
@@ -17,8 +17,8 @@
       "provider": "Groq",
       "price": 0.6,
       "status": "ok",
-      "ttft": 0.4,
-      "tps": 659
+      "ttft": 0.66,
+      "tps": 623
     },
     {
       "id": "groq-gptoss20",
@@ -26,8 +26,8 @@
       "provider": "Groq",
       "price": 0.3,
       "status": "ok",
-      "ttft": 0.32,
-      "tps": 977
+      "ttft": 0.5,
+      "tps": 988
     },
     {
       "id": "groq-qwen",
@@ -42,9 +42,8 @@
       "label": "Gemini 3.6 Flash",
       "provider": "Google",
       "price": 3.75,
-      "status": "ok",
-      "ttft": 8.36,
-      "tps": 1191
+      "status": "error",
+      "note": "This operation was aborted"
     },
     {
       "id": "gem-flash25",
@@ -52,8 +51,8 @@
       "provider": "Google",
       "price": 2.5,
       "status": "ok",
-      "ttft": 0.81,
-      "tps": 319
+      "ttft": 0.87,
+      "tps": 321
     },
     {
       "id": "or-qwennext",
@@ -68,21 +67,12 @@
       "label": "Gemma 4 31B",
       "provider": "OpenRouter (free)",
       "price": 0,
-      "status": "error",
-      "note": "HTTP 429: {\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"google/gemma-4-31b-it:free is temporarily rate-limited upstream. Please re"
+      "status": "ok",
+      "ttft": 1.46,
+      "tps": 39
     }
   ],
   "history": [
-    {
-      "t": "08:57 UTC",
-      "scores": {
-        "groq-gptoss120": 484,
-        "groq-gptoss20": 970,
-        "gem-flash20": 1,
-        "gem-flash25": 328,
-        "or-gemma": 39
-      }
-    },
     {
       "t": "21:15 UTC",
       "scores": {
@@ -868,6 +858,15 @@
         "groq-gptoss20": 977,
         "gem-flash20": 1191,
         "gem-flash25": 319
+      }
+    },
+    {
+      "t": "13:41 UTC",
+      "scores": {
+        "groq-gptoss120": 623,
+        "groq-gptoss20": 988,
+        "gem-flash25": 321,
+        "or-gemma": 39
       }
     }
   ]
