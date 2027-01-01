@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01 02:41 UTC",
+  "updated": "2027-01-01 10:12 UTC",
   "vantage": "GitHub Actions runner (US)",
   "sample": false,
   "models": [
@@ -17,8 +17,8 @@
       "provider": "Groq",
       "price": 0.6,
       "status": "ok",
-      "ttft": 0.51,
-      "tps": 652
+      "ttft": 0.46,
+      "tps": 691
     },
     {
       "id": "groq-gptoss20",
@@ -26,8 +26,8 @@
       "provider": "Groq",
       "price": 0.3,
       "status": "ok",
-      "ttft": 0.55,
-      "tps": 981
+      "ttft": 0.33,
+      "tps": 982
     },
     {
       "id": "groq-qwen",
@@ -43,8 +43,8 @@
       "provider": "Google",
       "price": 3.75,
       "status": "ok",
-      "ttft": 8.87,
-      "tps": 926
+      "ttft": 17.58,
+      "tps": 1012
     },
     {
       "id": "gem-flash25",
@@ -52,8 +52,8 @@
       "provider": "Google",
       "price": 2.5,
       "status": "ok",
-      "ttft": 0.81,
-      "tps": 471
+      "ttft": 0.89,
+      "tps": 387
     },
     {
       "id": "or-qwennext",
@@ -68,20 +68,12 @@
       "label": "Gemma 4 31B",
       "provider": "OpenRouter (free)",
       "price": 0,
-      "status": "error",
-      "note": "HTTP 429: {\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"google/gemma-4-31b-it:free is temporarily rate-limited upstream. Please re"
+      "status": "ok",
+      "ttft": 1.28,
+      "tps": 40
     }
   ],
   "history": [
-    {
-      "t": "23:44 UTC",
-      "scores": {
-        "groq-gptoss120": 492,
-        "groq-gptoss20": 979,
-        "gem-flash20": 1829,
-        "gem-flash25": 363
-      }
-    },
     {
       "t": "18:30 UTC",
       "scores": {
@@ -866,6 +858,16 @@
         "groq-gptoss20": 981,
         "gem-flash20": 926,
         "gem-flash25": 471
+      }
+    },
+    {
+      "t": "10:12 UTC",
+      "scores": {
+        "groq-gptoss120": 691,
+        "groq-gptoss20": 982,
+        "gem-flash20": 1012,
+        "gem-flash25": 387,
+        "or-gemma": 40
       }
     }
   ]
