@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01 10:12 UTC",
+  "updated": "2027-01-01 18:10 UTC",
   "vantage": "GitHub Actions runner (US)",
   "sample": false,
   "models": [
@@ -17,8 +17,8 @@
       "provider": "Groq",
       "price": 0.6,
       "status": "ok",
-      "ttft": 0.46,
-      "tps": 691
+      "ttft": 0.14,
+      "tps": 665
     },
     {
       "id": "groq-gptoss20",
@@ -26,8 +26,8 @@
       "provider": "Groq",
       "price": 0.3,
       "status": "ok",
-      "ttft": 0.33,
-      "tps": 982
+      "ttft": 0.31,
+      "tps": 958
     },
     {
       "id": "groq-qwen",
@@ -42,9 +42,8 @@
       "label": "Gemini 3.6 Flash",
       "provider": "Google",
       "price": 3.75,
-      "status": "ok",
-      "ttft": 17.58,
-      "tps": 1012
+      "status": "error",
+      "note": "HTTP 503: [{ \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again late"
     },
     {
       "id": "gem-flash25",
@@ -52,8 +51,8 @@
       "provider": "Google",
       "price": 2.5,
       "status": "ok",
-      "ttft": 0.89,
-      "tps": 387
+      "ttft": 3.35,
+      "tps": 337
     },
     {
       "id": "or-qwennext",
@@ -68,21 +67,11 @@
       "label": "Gemma 4 31B",
       "provider": "OpenRouter (free)",
       "price": 0,
-      "status": "ok",
-      "ttft": 1.28,
-      "tps": 40
+      "status": "error",
+      "note": "HTTP 429: {\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"google/gemma-4-31b-it:free is temporarily rate-limited upstream. Please re"
     }
   ],
   "history": [
-    {
-      "t": "18:30 UTC",
-      "scores": {
-        "groq-gptoss120": 483,
-        "groq-gptoss20": 941,
-        "gem-flash20": 795,
-        "gem-flash25": 381
-      }
-    },
     {
       "t": "19:57 UTC",
       "scores": {
@@ -868,6 +857,14 @@
         "gem-flash20": 1012,
         "gem-flash25": 387,
         "or-gemma": 40
+      }
+    },
+    {
+      "t": "18:10 UTC",
+      "scores": {
+        "groq-gptoss120": 665,
+        "groq-gptoss20": 958,
+        "gem-flash25": 337
       }
     }
   ]
