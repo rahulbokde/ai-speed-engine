@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01 23:30 UTC",
+  "updated": "2027-01-02 03:40 UTC",
   "vantage": "GitHub Actions runner (US)",
   "sample": false,
   "models": [
@@ -17,8 +17,8 @@
       "provider": "Groq",
       "price": 0.6,
       "status": "ok",
-      "ttft": 0.46,
-      "tps": 686
+      "ttft": 0.2,
+      "tps": 687
     },
     {
       "id": "groq-gptoss20",
@@ -26,8 +26,8 @@
       "provider": "Groq",
       "price": 0.3,
       "status": "ok",
-      "ttft": 0.38,
-      "tps": 889
+      "ttft": 0.34,
+      "tps": 833
     },
     {
       "id": "groq-qwen",
@@ -43,8 +43,8 @@
       "provider": "Google",
       "price": 3.75,
       "status": "ok",
-      "ttft": 17.38,
-      "tps": 560
+      "ttft": 18.52,
+      "tps": 450
     },
     {
       "id": "gem-flash25",
@@ -52,8 +52,8 @@
       "provider": "Google",
       "price": 2.5,
       "status": "ok",
-      "ttft": 0.76,
-      "tps": 408
+      "ttft": 0.95,
+      "tps": 223
     },
     {
       "id": "or-qwennext",
@@ -73,15 +73,6 @@
     }
   ],
   "history": [
-    {
-      "t": "10:13 UTC",
-      "scores": {
-        "groq-gptoss120": 479,
-        "groq-gptoss20": 962,
-        "gem-flash20": 1023,
-        "gem-flash25": 160
-      }
-    },
     {
       "t": "19:02 UTC",
       "scores": {
@@ -866,6 +857,15 @@
         "groq-gptoss20": 889,
         "gem-flash20": 560,
         "gem-flash25": 408
+      }
+    },
+    {
+      "t": "03:40 UTC",
+      "scores": {
+        "groq-gptoss120": 687,
+        "groq-gptoss20": 833,
+        "gem-flash20": 450,
+        "gem-flash25": 223
       }
     }
   ]
