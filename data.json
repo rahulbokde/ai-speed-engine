@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02 03:40 UTC",
+  "updated": "2027-01-02 10:49 UTC",
   "vantage": "GitHub Actions runner (US)",
   "sample": false,
   "models": [
@@ -17,8 +17,8 @@
       "provider": "Groq",
       "price": 0.6,
       "status": "ok",
-      "ttft": 0.2,
-      "tps": 687
+      "ttft": 0.37,
+      "tps": 671
     },
     {
       "id": "groq-gptoss20",
@@ -26,8 +26,8 @@
       "provider": "Groq",
       "price": 0.3,
       "status": "ok",
-      "ttft": 0.34,
-      "tps": 833
+      "ttft": 0.22,
+      "tps": 1025
     },
     {
       "id": "groq-qwen",
@@ -42,9 +42,8 @@
       "label": "Gemini 3.6 Flash",
       "provider": "Google",
       "price": 3.75,
-      "status": "ok",
-      "ttft": 18.52,
-      "tps": 450
+      "status": "error",
+      "note": "This operation was aborted"
     },
     {
       "id": "gem-flash25",
@@ -52,8 +51,8 @@
       "provider": "Google",
       "price": 2.5,
       "status": "ok",
-      "ttft": 0.95,
-      "tps": 223
+      "ttft": 0.68,
+      "tps": 374
     },
     {
       "id": "or-qwennext",
@@ -68,20 +67,12 @@
       "label": "Gemma 4 31B",
       "provider": "OpenRouter (free)",
       "price": 0,
-      "status": "error",
-      "note": "HTTP 429: {\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"google/gemma-4-31b-it:free is temporarily rate-limited upstream. Please re"
+      "status": "ok",
+      "ttft": 1.06,
+      "tps": 40
     }
   ],
   "history": [
-    {
-      "t": "19:02 UTC",
-      "scores": {
-        "groq-gptoss120": 487,
-        "groq-gptoss20": 946,
-        "gem-flash20": 1368,
-        "gem-flash25": 364
-      }
-    },
     {
       "t": "01:44 UTC",
       "scores": {
@@ -866,6 +857,15 @@
         "groq-gptoss20": 833,
         "gem-flash20": 450,
         "gem-flash25": 223
+      }
+    },
+    {
+      "t": "10:49 UTC",
+      "scores": {
+        "groq-gptoss120": 671,
+        "groq-gptoss20": 1025,
+        "gem-flash25": 374,
+        "or-gemma": 40
       }
     }
   ]
